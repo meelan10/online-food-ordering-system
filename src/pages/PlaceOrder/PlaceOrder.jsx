@@ -54,4 +54,4 @@ const {getTotalCartAmount} =useContext(StoreContext)
   )
 }
 
-export default PlaceOrder;
+export default PlaceOrder
