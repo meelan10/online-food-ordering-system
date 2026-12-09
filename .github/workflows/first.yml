@@ -1,21 +1,27 @@
 
-name: "first workflow"
+name: First Workflow
 
 on: push
 
 jobs:
   hello-job:
     runs-on: ubuntu-latest
+
     steps:
-      - name: checkout
+      - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: npm 
-      - name: install dependency
+          cache: npm
+
+      - name: Install dependencies
         run: npm ci
 
-      - name: make react build 
+      - name: Make React build
         run: npm run build
+
 
 
