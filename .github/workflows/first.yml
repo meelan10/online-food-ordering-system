@@ -1,13 +1,17 @@
+
 name: Second-workflow
-on: push 
+
+on: push
+
 jobs:
   hello-job:
-      runs-on: ubuntu-latest
-      steps:
-        -name: "welcome"
-         run echo "welcome ti the code step by step"
-  Bye-job:
-     runs-on: ubuntu-latest
-     steps:
-        -name: "Bye"
-         run echo "Bye Bye the code step by step"
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Welcome"
+        run: echo "Welcome to the code step by step"
+
+  bye-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Bye"
+        run: echo "Bye Bye the code step by step"
