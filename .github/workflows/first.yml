@@ -1,19 +1,21 @@
 
-name: Second-workflow
+name: "first workflow"
 
-on: 
-    push:
-    workflow_dispatch:
+on: push
 
 jobs:
   hello-job:
     runs-on: ubuntu-latest
     steps:
-      - name: "Welcome"
-        run: echo "Welcome to the code step by step"
+      - name: checkout
+        uses: action/checkout@v4
+        with:
+          node-version: 24
+          cache: npm 
+      - name: install dependency
+        run: npm ci
 
-  bye-job:
-    runs-on: ubuntu-latest
-    steps:
-      - name: "Bye"
-        run: echo "Bye Bye the code step by step"
+      - name: make react build 
+        run: npm run build
+
+
