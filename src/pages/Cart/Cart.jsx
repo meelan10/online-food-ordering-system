@@ -4,7 +4,7 @@ import { StoreContext } from '../../context/StoreContext'
 import { food_list } from '../../assets/assets';
 import { useNavigate } from 'react-router-dom';
 const Cart = () => {
-  const {cartItems, removeFromCarte, getTotalCartAmount} = useContext(StoreContext);
+  const {cartItems, getTotalCartAmount} = useContext(StoreContext);
   const navigate = useNavigate();
   return (
     <div className='cart'> 
@@ -19,7 +19,7 @@ const Cart = () => {
       </div>
       <br />
       <hr />
-      {food_list.map((item, index)=> {
+      {food_list.map((item)=> {
         if(cartItems[item._id]>0)
         {
           return (
