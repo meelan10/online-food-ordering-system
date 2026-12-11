@@ -1,5 +1,5 @@
 
-# 🍔 Food Delivery App (MERN Stack)
+# 🍔 Food Delivery App 
 
 
 
