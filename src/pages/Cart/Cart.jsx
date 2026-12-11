@@ -4,7 +4,7 @@ import { StoreContext } from '../../context/StoreContext'
 import { food_list } from '../../assets/assets';
 import { useNavigate } from 'react-router-dom';
 const Cart = () => {
-  const {cartItems, getTotalCartAmount} = useContext(StoreContext);
+ const { cartItems, getTotalCartAmount, removeFromCart } = useContext(StoreContext);
   const navigate = useNavigate();
   return (
     <div className='cart'> 
@@ -23,7 +23,7 @@ const Cart = () => {
         if(cartItems[item._id]>0)
         {
           return (
-          <div>
+          <div key={item._id}>
             <div className="cart-items-item cart-items-item">
              <img src={item.image} alt="" />
              <p>{item.name}</p>

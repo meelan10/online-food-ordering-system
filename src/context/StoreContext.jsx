@@ -1,6 +1,8 @@
-import { createContext, useState } from "react";
+import { useState } from "react";
+import { StoreContext } from "./StoreContextDefinition";
 import { food_list } from "../assets/assets";
-export const StoreContext = createContext(null)
+
+export { StoreContext };
 
 const StoreContextProvider =(props) => {
 
