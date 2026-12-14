@@ -4,8 +4,7 @@ A React-based web application integrated with **GitHub Actions** for CI/CD autom
 
 ## 🌐 Live Demo
 
-🔗 **Live Application:** [Add Your Vercel URL Here]
-
+🔗 **Live Application:** https://online-food-ordering-system-gold.vercel.app
 ## 🛠️ Tech Stack
 
 - **Frontend:** React.js
